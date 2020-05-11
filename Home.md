@@ -41,7 +41,7 @@ If your environment is mac os, you should run **start_app_macos.sh** and do not 
 Then you should implement these:
 - The Kotlin program of Rock, Paper, Scissors, Lizard, Spock Player (RPSLSPlayer )
 - A client function to post image (encoded in base64) to the API. A python example locates at [test_app.py](https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project/blob/master/tests/test_app.py)
-You can try run test_app.py and know what you will get, then implement the same function in Kotlin. **Note** When you are going to get gesture from the response of API, you should check the response['code']. Only when it is 200, you can get valid result from API. When the code is 402, it means that the gestureRecognition works incorrectly. When the code is 502, it means that landmarkExtraction works incorrectly. 
+You can try run test_app.py and know what you will get, then implement the same function in Kotlin. **Note** When you are going to get gesture from the response of API, you should check the response['code'] firstly. Only when it is 200, you can get valid result from API. When the code is 402, it means that the gestureRecognition works incorrectly. When the code is 502, it means that landmarkExtraction works incorrectly. 
 
 
 
