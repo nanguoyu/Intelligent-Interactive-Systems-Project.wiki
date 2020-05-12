@@ -17,6 +17,7 @@ git clone https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.gi
 cd Intelligent-Interactive-Systems-Project
 pip install -r requirements.txt
 pip install .
+python DownloadWeights.py
 ```
 Then you should implement these
 - train a neural network model and save it at /Intelligent-Interactive-Systems-Project/RPSLSPlayer/model/
@@ -31,6 +32,7 @@ git clone https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.gi
 cd Intelligent-Interactive-Systems-Project
 pip install -r requirements.txt
 pip install .
+python DownloadWeights.py
 ```
 Then you can start the API system and its extraction and recognition server:
 
