@@ -13,7 +13,7 @@ In this Wiki, We will introduce what should you do to contribute this project.
 You should git clone this project 
  in your environment. 
 ``` 
-git https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.git
+git clone https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.git
 cd Intelligent-Interactive-Systems-Project
 pip install -r requirements.txt
 pip install .
@@ -27,7 +27,7 @@ Then you should implement these
 You should git clone this project 
  in your environment. 
 ``` 
-git https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.git
+git clone https://github.com/nanguoyu/Intelligent-Interactive-Systems-Project.git
 cd Intelligent-Interactive-Systems-Project
 pip install -r requirements.txt
 pip install .
